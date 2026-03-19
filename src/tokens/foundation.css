@@ -1,0 +1,45 @@
+/*
+ * ============================================
+ * FOUNDATION TOKENS (Raw Palette)
+ * ============================================
+ *
+ * These are the raw color values in the design system.
+ * They represent the full palette available to the brand
+ * and are named by their visual identity, NOT by their role.
+ *
+ * IMPORTANT: Components should NEVER reference these directly.
+ * Instead, semantic tokens (defined in semantic.css) map these
+ * raw values to role-based names like --color-bg-canvas.
+ *
+ * Think of foundation tokens as the "paint cans" in a store.
+ * Semantic tokens decide which paint goes on which wall.
+ * ============================================
+ */
+
+:root {
+  /* ---- Primary / Brand ---- */
+  --color-primary-light: #DEF154;    /* Lime */
+  --color-primary-dark: #14394C;     /* Dark Teal */
+  --color-primary-dark-hover: #1A4D66;
+  --color-primary-light-hover: #E8F87A;
+
+  /* ---- Neutrals ---- */
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-50: #F8F9FA;
+  --color-neutral-100: #F1F3F5;
+  --color-neutral-200: #E9ECEF;
+  --color-neutral-300: #DEE2E6;
+  --color-neutral-400: #CED4DA;
+  --color-neutral-500: #ADB5BD;
+  --color-neutral-600: #868E96;
+  --color-neutral-700: #495057;
+  --color-neutral-800: #343A40;
+  --color-neutral-900: #212529;
+  --color-neutral-1000: #000000;
+
+  /* ---- Feedback / Accent ---- */
+  --color-red-500: #E03131;
+  --color-green-500: #2F9E44;
+  --color-amber-500: #F59F00;
+  --color-blue-500: #1971C2;
+}

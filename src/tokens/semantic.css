@@ -1,0 +1,174 @@
+/*
+ * ============================================
+ * SEMANTIC TOKENS (Role-based Mappings)
+ * ============================================
+ *
+ * Semantic tokens map foundation palette values to UI roles.
+ * Their names describe PURPOSE, not color:
+ *   --color-bg-canvas    (not --color-white-bg)
+ *   --color-action-primary (not --color-blue-button)
+ *
+ * Each theme block remaps these same semantic names to
+ * different foundation values. Components only reference
+ * semantic tokens, so switching themes requires ZERO
+ * changes to component code or classes.
+ *
+ * Architecture:
+ *   Foundation tokens  →  "what colors exist"
+ *   Semantic tokens    →  "what role does each color play"
+ *   Theme scopes       →  "which foundation value fills each role"
+ * ============================================
+ */
+
+/* ================================================
+   LIGHT THEME (default)
+   ================================================ */
+[data-theme="light"] {
+  /* Backgrounds */
+  --color-bg-canvas: var(--color-neutral-50);
+  --color-bg-surface: var(--color-neutral-0);
+  --color-bg-surface-raised: var(--color-neutral-0);
+
+  /* Text */
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-disabled: var(--color-neutral-400);
+
+  /* Borders */
+  --color-border-default: var(--color-neutral-200);
+  --color-border-strong: var(--color-neutral-400);
+
+  /* Actions — Primary (Dark Teal in light theme) */
+  --color-action-primary: var(--color-primary-dark);
+  --color-action-primary-hover: var(--color-primary-dark-hover);
+  --color-action-primary-text: var(--color-neutral-0);
+
+  /* Actions — Secondary */
+  --color-action-secondary: transparent;
+  --color-action-secondary-hover: var(--color-neutral-100);
+  --color-action-secondary-text: var(--color-primary-dark);
+  --color-action-secondary-border: var(--color-neutral-300);
+
+  /* Inputs */
+  --color-input-bg: var(--color-neutral-0);
+  --color-input-border: var(--color-neutral-300);
+  --color-input-border-focus: var(--color-primary-dark);
+  --color-input-text: var(--color-neutral-900);
+  --color-input-placeholder: var(--color-neutral-400);
+  --color-input-label: var(--color-neutral-700);
+
+  /* Focus */
+  --color-focus-ring: rgba(20, 57, 76, 0.4);
+
+  /* Toggle */
+  --color-toggle-active-track: var(--color-primary-dark);
+  --color-toggle-inactive-track: var(--color-neutral-300);
+  --color-toggle-knob: var(--color-neutral-0);
+
+  /* Badge */
+  --color-badge-bg: rgba(20, 57, 76, 0.1);
+  --color-badge-text: var(--color-primary-dark);
+}
+
+/* ================================================
+   DARK THEME
+   ================================================ */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --color-bg-canvas: var(--color-neutral-900);
+  --color-bg-surface: var(--color-neutral-800);
+  --color-bg-surface-raised: var(--color-neutral-700);
+
+  /* Text */
+  --color-text-primary: var(--color-neutral-50);
+  --color-text-secondary: var(--color-neutral-400);
+  --color-text-disabled: var(--color-neutral-600);
+
+  /* Borders */
+  --color-border-default: var(--color-neutral-700);
+  --color-border-strong: var(--color-neutral-500);
+
+  /* Actions — Primary (Lime in dark theme) */
+  --color-action-primary: var(--color-primary-light);
+  --color-action-primary-hover: var(--color-primary-light-hover);
+  --color-action-primary-text: var(--color-neutral-900);
+
+  /* Actions — Secondary */
+  --color-action-secondary: transparent;
+  --color-action-secondary-hover: var(--color-neutral-700);
+  --color-action-secondary-text: var(--color-primary-light);
+  --color-action-secondary-border: var(--color-neutral-600);
+
+  /* Inputs */
+  --color-input-bg: var(--color-neutral-800);
+  --color-input-border: var(--color-neutral-600);
+  --color-input-border-focus: var(--color-primary-light);
+  --color-input-text: var(--color-neutral-50);
+  --color-input-placeholder: var(--color-neutral-500);
+  --color-input-label: var(--color-neutral-300);
+
+  /* Focus */
+  --color-focus-ring: rgba(222, 241, 84, 0.4);
+
+  /* Toggle */
+  --color-toggle-active-track: var(--color-primary-light);
+  --color-toggle-inactive-track: var(--color-neutral-600);
+  --color-toggle-knob: var(--color-neutral-900);
+
+  /* Badge */
+  --color-badge-bg: rgba(222, 241, 84, 0.15);
+  --color-badge-text: var(--color-primary-light);
+}
+
+/* ================================================
+   BRAND-ALT THEME
+   Combines both brand colors: dark teal backgrounds
+   with lime accents — showing how the same semantic
+   structure supports a completely different identity.
+   ================================================ */
+[data-theme="brand-alt"] {
+  /* Backgrounds */
+  --color-bg-canvas: var(--color-primary-dark);
+  --color-bg-surface: #173F54;
+  --color-bg-surface-raised: #1C4A60;
+
+  /* Text */
+  --color-text-primary: var(--color-neutral-50);
+  --color-text-secondary: var(--color-neutral-400);
+  --color-text-disabled: var(--color-neutral-600);
+
+  /* Borders */
+  --color-border-default: #1E5068;
+  --color-border-strong: #2A6D8A;
+
+  /* Actions — Primary (Lime on dark teal) */
+  --color-action-primary: var(--color-primary-light);
+  --color-action-primary-hover: var(--color-primary-light-hover);
+  --color-action-primary-text: var(--color-primary-dark);
+
+  /* Actions — Secondary */
+  --color-action-secondary: transparent;
+  --color-action-secondary-hover: #1E5068;
+  --color-action-secondary-text: var(--color-primary-light);
+  --color-action-secondary-border: #2A6D8A;
+
+  /* Inputs */
+  --color-input-bg: #173F54;
+  --color-input-border: #2A6D8A;
+  --color-input-border-focus: var(--color-primary-light);
+  --color-input-text: var(--color-neutral-50);
+  --color-input-placeholder: var(--color-neutral-500);
+  --color-input-label: var(--color-primary-light);
+
+  /* Focus */
+  --color-focus-ring: rgba(222, 241, 84, 0.35);
+
+  /* Toggle */
+  --color-toggle-active-track: var(--color-primary-light);
+  --color-toggle-inactive-track: #2A6D8A;
+  --color-toggle-knob: var(--color-primary-dark);
+
+  /* Badge */
+  --color-badge-bg: rgba(222, 241, 84, 0.15);
+  --color-badge-text: var(--color-primary-light);
+}

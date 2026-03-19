@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "./tokens/foundation.css";
+@import "./tokens/semantic.css";
+
+/*
+ * Map semantic CSS variables to Tailwind's @theme so we can use
+ * utility classes like bg-bg-canvas, text-text-primary, etc.
+ *
+ * Tailwind v4 @theme creates utility classes from these definitions.
+ * The var() references resolve at runtime based on the active [data-theme].
+ */
+@theme {
+  /* Backgrounds */
+  --color-bg-canvas: var(--color-bg-canvas);
+  --color-bg-surface: var(--color-bg-surface);
+  --color-bg-surface-raised: var(--color-bg-surface-raised);
+
+  /* Text */
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-disabled: var(--color-text-disabled);
+
+  /* Borders */
+  --color-border-default: var(--color-border-default);
+  --color-border-strong: var(--color-border-strong);
+
+  /* Actions — Primary */
+  --color-action-primary: var(--color-action-primary);
+  --color-action-primary-hover: var(--color-action-primary-hover);
+  --color-action-primary-text: var(--color-action-primary-text);
+
+  /* Actions — Secondary */
+  --color-action-secondary: var(--color-action-secondary);
+  --color-action-secondary-hover: var(--color-action-secondary-hover);
+  --color-action-secondary-text: var(--color-action-secondary-text);
+  --color-action-secondary-border: var(--color-action-secondary-border);
+
+  /* Inputs */
+  --color-input-bg: var(--color-input-bg);
+  --color-input-border: var(--color-input-border);
+  --color-input-border-focus: var(--color-input-border-focus);
+  --color-input-text: var(--color-input-text);
+  --color-input-placeholder: var(--color-input-placeholder);
+  --color-input-label: var(--color-input-label);
+
+  /* Focus */
+  --color-focus-ring: var(--color-focus-ring);
+
+  /* Toggle */
+  --color-toggle-active-track: var(--color-toggle-active-track);
+  --color-toggle-inactive-track: var(--color-toggle-inactive-track);
+  --color-toggle-knob: var(--color-toggle-knob);
+
+  /* Badge */
+  --color-badge-bg: var(--color-badge-bg);
+  --color-badge-text: var(--color-badge-text);
+}
+
+/* Smooth transitions when switching themes */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
